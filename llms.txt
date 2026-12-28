@@ -1,0 +1,48 @@
+# C&C Map Editor manual
+
+> How to make maps, missions and co-op missions for the Command & Conquer Remastered Collection with C&C Map Editor, on Windows and
+> Linux. Each page is self-contained: when you need it, what to do, and how it was verified. EA has not endorsed and does not
+> support this product.
+
+Every page's frontmatter carries `holds_for` (the editor version it was checked against), `status`, and `unproven` (what
+hasn't been seen to work yet). Agents that make or change maps should use the command line: it never writes over its input, and it
+writes nothing when an operation fails.
+
+## Getting started
+
+- [What the map editor is](getting-started/what-it-is.md): What C&C Map Editor makes, which games, mods and systems it works with, and how it compares with the other editors.
+- [Installing and starting](getting-started/installing.md): Getting the editor, starting it on Windows and Linux, and telling it where the game and your mods are.
+- [Your first map](getting-started/your-first-map.md): A small skirmish map from nothing to the game’s lobby, in ten steps.
+
+## Editing
+
+- [The window and its controls](editing/the-window.md): What each part of the editor’s window does, the mouse, the keys, zooming, the search box and the status line.
+- [Ground, trees, walls and ore](editing/ground-and-trees.md): The Tiles, Terrain, Overlay and Smudge tabs, how pieces of ground fit together, and why some aren’t offered on every theatre.
+- [Buildings, units and infantry](editing/buildings-and-units.md): Placing, moving and changing objects, what each property means, and making a base the computer rebuilds.
+- [Waypoints and cell triggers](editing/waypoints-and-cell-triggers.md): Numbered places on the map that players, teams and triggers use, and cells that set off a trigger when something enters them.
+- [Map settings](editing/map-settings.md): What is on each tab of the Settings window, and the few settings most maps need.
+- [Triggers](editing/triggers.md): How a trigger works, what is in the Triggers window, linking triggers to objects, cells and teams, and common ones to copy.
+- [Teams](editing/teams.md): Groups of units that a trigger sends or that the computer builds, where they come from and the orders they follow.
+- [Saving and playing](editing/saving-and-playing.md): Where to save so the game finds a map, what a map needs before it can be saved, the files the editor writes, and backups.
+
+## Missions
+
+- [Co-op missions](missions/co-op-missions.md): Making a mission that two or more players win or lose together: seats, starts, bases, factions, winning and testing.
+- [Converting a Tiberian Dawn map](missions/converting-tiberian-dawn.md): Turning a Tiberian Dawn map into a Red Alert one for a mod with Tiberian Dawn’s theatres: what comes across, what doesn’t, and how.
+- [Several maps in one](missions/several-maps-in-one.md): Putting another map into the open one, side by side or laid over each other where they show the same place. Experimental.
+
+## For mod authors
+
+- [Teaching the editor your mod](for-mod-authors/mapeditor-json.md): A mapeditor.json beside your mod’s ccmod.json puts your buildings, units and theatres into the editor. What to write first, and how to test it.
+
+## Command line
+
+- [The command line](command-line/cncmap.md): What cncmap does: describe, check, draw, make, convert and join maps without the window.
+- [Placing by command](command-line/placing-by-command.md): The operations of cncmap edit, for placing and removing ground, objects and waypoints from a script.
+- [Missions from patterns](command-line/mission-patterns.md): Write win, lose, reinforcements, attack waves and ambushes as a short file, and let cncmap make the triggers and teams. Red Alert only.
+
+## Help
+
+- [When something goes wrong](troubleshooting.md): Messages the editor shows and what to do, and maps that don’t show up or look wrong in the game.
+- [Still open](still-open.md): What this manual says that nobody has yet seen work, and how you can help.
+- [Contributing](CONTRIBUTING.md): How to report a mistake in the map editor manual or say that something unproven works.

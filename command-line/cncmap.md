@@ -1,0 +1,51 @@
+---
+title: The command line
+description: "What cncmap does: describe, check, draw, make, convert and join maps without the window."
+tags: [command line, cncmap, scripts, render, validate]
+holds_for: editor 0.9.0
+status: working
+unproven: []
+---
+
+> [!NOTE]
+> EA has not endorsed and does not support this product.
+
+# The command line
+
+## When you need this
+You want to check or draw many maps at once, or make maps from a script.
+
+`cncmap` comes in the same folder as the editor. From source, write `dotnet run --project MobiusCli --` instead of `cncmap`.
+
+## The commands
+| Command | What it does |
+|---|---|
+| `cncmap info <map>` | Describes a map: game, theatre, size, counts, and what it doesn't know |
+| `cncmap validate <map>` | Says what would be lost or is wrong. Its exit code is 0 when nothing is |
+| `cncmap render <map> <picture.png>` | Draws it. `--scale 0.25` sets the size, `--bounds-only` leaves out the edge |
+| `cncmap save <map> <new map>` | Reads and writes it |
+| `cncmap new <map>` | Makes an empty one. `--theater Snow`, `--grid 256` with a mod for larger maps |
+| `cncmap edit <map> --out <new map> …` | Places and removes things: [Placing by command](placing-by-command.md) |
+| `cncmap expand-mission <map> <file.json> --out <new map>` | Writes triggers and teams: [Missions from patterns](mission-patterns.md) |
+| `cncmap convert-td <map> --out <new map>` | [Converts a Tiberian Dawn map](../missions/converting-tiberian-dawn.md). `--side GDI` or `Nod`, `--at x,y` for the corner |
+| `cncmap stitch <map> <other map> --out <new map>` | [Puts a map into another](../missions/several-maps-in-one.md). Experimental. Without `--at x,y` it looks for where they meet |
+| `cncmap mods` | Lists the mods it finds |
+
+**It never writes over the map it reads.** The result always goes to a file you name.
+
+## Options for all of them
+| Option | What it means |
+|---|---|
+| `--mod <folder>` | Load a mod. Repeat it for more; the last wins, as in the game |
+| `--game-type TD` | The map is a Tiberian Dawn one. Red Alert is assumed |
+| `--game <folder>` | Where the game is, if it isn't found by itself |
+
+## An example
+Draw every map in a folder:
+
+```bash
+for map in *.mpr; do cncmap render "$map" "${map%.mpr}.png" --scale 0.125 --bounds-only; done
+```
+
+## How it was verified
+The editor's tests run each command and check what it writes. The commands on this page were run as written.
