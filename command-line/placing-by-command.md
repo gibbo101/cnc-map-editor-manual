@@ -23,6 +23,9 @@ cncmap edit in.ini --out out.ini \
   --set-waypoint 20@45,45
 ```
 
+This is for a Linux shell. In Windows PowerShell, write it on one line, with quotes round each value that has a comma:
+[On Windows](cncmap.md#on-windows).
+
 The operations run in the order given. **If one can't be done, nothing is written**, and it says why: an unknown name, a cell that
 is taken, or a map that breaks the game's rules.
 

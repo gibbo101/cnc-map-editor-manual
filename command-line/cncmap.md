@@ -1,10 +1,10 @@
 ---
 title: The command line
 description: "What cncmap does: describe, check, draw, make, convert and join maps without the window."
-tags: [command line, cncmap, scripts, render, validate]
+tags: [command line, cncmap, scripts, render, validate, Windows, PowerShell]
 holds_for: editor 0.9.0
 status: working
-unproven: []
+unproven: [the PowerShell commands on a real Windows PC]
 ---
 
 > [!NOTE]
@@ -47,5 +47,25 @@ Draw every map in a folder:
 for map in *.mpr; do cncmap render "$map" "${map%.mpr}.png" --scale 0.125 --bounds-only; done
 ```
 
+The examples in this manual are for a Linux shell.
+
+## On Windows
+Open PowerShell in the editor's folder and write `.\cncmap.exe` instead of `cncmap`.
+
+- **Put quotes round anything with a comma in it.** PowerShell takes `1,1` for two things, so the command fails. Write `"1,1"`.
+- **Write a command on one line.** The `\` at a line's end in the examples is for Linux.
+
+```powershell
+.\cncmap.exe convert-td SCG01EA.INI --out gdi1.mpr --side GDI --at "1,1" --mod "C:\path\to\your-mod"
+.\cncmap.exe edit in.ini --out out.ini --place-unit "2TNK@40,52:house=USSR,facing=64" --set-waypoint "20@45,45"
+```
+
+Draw every map in a folder:
+
+```powershell
+Get-ChildItem *.mpr | ForEach-Object { .\cncmap.exe render $_.FullName "$($_.BaseName).png" --scale 0.125 --bounds-only }
+```
+
 ## How it was verified
-The editor's tests run each command and check what it writes. The commands on this page were run as written.
+The editor's tests run each command and check what it writes. The Linux commands on this page were run as written.
+The PowerShell ones follow PowerShell's rules for arguments and haven't been run on a Windows PC yet.
