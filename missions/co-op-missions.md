@@ -2,7 +2,7 @@
 title: Co-op missions
 description: "Making a mission that two or more players win or lose together: seats, starts, bases, factions, winning and testing."
 tags: [co-op, multiplayer, missions, Tiberian Factions, LAN]
-holds_for: editor 0.9.0
+holds_for: editor 0.10.0
 status: working
 unproven: [a mission made from scratch in this editor played by two people]
 ---
@@ -35,6 +35,16 @@ Then give each player what they need:
    it with a trigger.
 3. **Money and technology.** Under Houses, set Credits, in hundreds, and Tech level for Multi1, Multi2 and the rest. A tech
    level the map sets wins over the lobby's.
+
+## From a single-player mission
+When the map has a single player with forces of their own, the Co-op tab offers to give player 1 all of it: units, buildings,
+teams, triggers, the win and the loss. Every player gets that house's credits, tech level, edge and allies. Undo takes it
+back in one step.
+
+Then share it out:
+
+1. Change the owner of what the other players should have.
+2. For each of them, add a trigger with the event "All Destroyed..." for their house and the action "Loser is...".
 
 ## Which construction yard
 In Tiberian Factions, each side has its own construction yard, and it decides what the player can build. The same goes for
