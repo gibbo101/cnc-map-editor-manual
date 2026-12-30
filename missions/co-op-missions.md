@@ -2,7 +2,7 @@
 title: Co-op missions
 description: "Making a mission that two or more players win or lose together: seats, starts, bases, factions, winning and testing."
 tags: [co-op, multiplayer, missions, Tiberian Factions, LAN]
-holds_for: editor 0.10.0
+holds_for: editor 0.10.1
 status: working
 unproven: [a mission made from scratch in this editor played by two people]
 ---
@@ -38,8 +38,12 @@ Then give each player what they need:
 
 ## From a single-player mission
 When the map has a single player with forces of their own, the Co-op tab offers to give player 1 all of it: units, buildings,
-teams, triggers, the win and the loss. Every player gets that house's credits, tech level, edge and allies. Undo takes it
-back in one step.
+teams, triggers, the win and the loss. Every player gets that house's credits, tech level, edge and allies, and a start beside
+the single player's. Undo takes it back in one step.
+
+A mission's own teams may use waypoints 0, 1 and so on for their routes, which are the players' starts here. The editor gives
+those points other numbers, so you can move the starts without moving a route. Version 0.10.0 doesn't: leave them where they
+are there.
 
 Then share it out:
 
