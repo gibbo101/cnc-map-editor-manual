@@ -2,7 +2,7 @@
 title: Installing and starting
 description: Getting the editor, starting it on Windows and Linux, and telling it where the game and your mods are.
 tags: [install, Windows, Linux, Steam, mods]
-holds_for: editor 0.9.0
+holds_for: editor 0.10.0
 status: working
 unproven: []
 ---
@@ -32,10 +32,19 @@ You want the editor running on your computer.
   Choose More info, then Run anyway.
 - **Linux:** unpack the `.tar.gz` anywhere and run `./cncmap-editor`.
 
-What changed in each version is on the [releases page](https://github.com/gibbo101/cnc-map-editor/releases). To update, unpack
-the new version and use that. Your choice of game and mods is kept.
+## Updating
+The editor asks GitHub for a newer version as it starts, and says so in a line under the buttons when there is one. **Check for
+updates** asks at any time, and has the tick box that switches off the asking at the start. The check sends nothing about you or
+your maps, and nothing installs by itself.
 
-**From source:** install the .NET 8 SDK, get the source from [GitHub](https://github.com/gibbo101/cnc-map-editor), and run
+1. Press **Download** in the Updates window. Your browser gets the file.
+2. Close the editor. Move out any maps you saved inside its folder, then delete the folder.
+3. Unpack the new version and use that. Your choice of game and mods is kept.
+
+What changed in each version is on the [releases page](https://github.com/gibbo101/cnc-map-editor/releases).
+
+## From source
+Install the .NET 8 SDK, get the source from [GitHub](https://github.com/gibbo101/cnc-map-editor), and run
 this in its folder.
 
 ```bash
