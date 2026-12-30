@@ -4,7 +4,7 @@ description: What C&C Map Editor makes, which games, mods and systems it works w
 tags: [maps, editor, mods, Linux, Windows]
 holds_for: editor 0.9.0
 status: working
-unproven: [the Windows version on a real Windows PC]
+unproven: []
 ---
 
 > [!NOTE]
@@ -41,5 +41,7 @@ If you make maps for the game without mods on Windows, Mobius is the older and b
 ## How it was verified
 - **Saving:** the editor's tests save all 230 of Red Alert's official maps and compare them with what Mobius writes, byte
   for byte. The same is done for 31 maps of Tiberian Factions.
+- **Windows:** the editor made, converted, joined and saved maps on a Windows 11 PC, and the command line wrote the same files
+  as on Linux.
 - **Drawing:** tests compare its picture of a map with Mobius's, pixel by pixel.
 - **Unknown types:** a test opens a mod's map without the mod, saves it and looks for what was lost.

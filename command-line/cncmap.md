@@ -4,7 +4,7 @@ description: "What cncmap does: describe, check, draw, make, convert and join ma
 tags: [command line, cncmap, scripts, render, validate, Windows, PowerShell]
 holds_for: editor 0.9.0
 status: working
-unproven: [the PowerShell commands on a real Windows PC]
+unproven: []
 ---
 
 > [!NOTE]
@@ -68,4 +68,4 @@ Get-ChildItem *.mpr | ForEach-Object { .\cncmap.exe render $_.FullName "$($_.Bas
 
 ## How it was verified
 The editor's tests run each command and check what it writes. The Linux commands on this page were run as written.
-The PowerShell ones follow PowerShell's rules for arguments and haven't been run on a Windows PC yet.
+The PowerShell ones were run on a Windows 11 PC, with files of their own.

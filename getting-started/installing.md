@@ -4,7 +4,7 @@ description: Getting the editor, starting it on Windows and Linux, and telling i
 tags: [install, Windows, Linux, Steam, mods]
 holds_for: editor 0.9.0
 status: working
-unproven: [the Windows version on a real Windows PC]
+unproven: []
 ---
 
 > [!NOTE]
@@ -23,19 +23,24 @@ You want the editor running on your computer.
 | The mod you make maps for, if any | From the Workshop, or as a folder |
 
 ## Get it
-**There is no public download yet.** When there is, it will be on the
-[GitHub page](https://github.com/gibbo101/cnc-map-editor). Until then you can build it: install the .NET 8 SDK, get the
-source, and run this in its folder.
-
-```bash
-dotnet run --project MobiusEditor.App
-```
-
-**From a download:**
+| System | Download |
+|---|---|
+| Windows 10 or later, 64-bit | [cnc-map-editor-windows-x64.zip](https://github.com/gibbo101/cnc-map-editor/releases/latest/download/cnc-map-editor-windows-x64.zip) |
+| Linux, 64-bit | [cnc-map-editor-linux-x64.tar.gz](https://github.com/gibbo101/cnc-map-editor/releases/latest/download/cnc-map-editor-linux-x64.tar.gz) |
 
 - **Windows:** unpack the zip anywhere and run `cncmap-editor.exe`. Windows may warn that it doesn't know the program.
   Choose More info, then Run anyway.
 - **Linux:** unpack the `.tar.gz` anywhere and run `./cncmap-editor`.
+
+What changed in each version is on the [releases page](https://github.com/gibbo101/cnc-map-editor/releases). To update, unpack
+the new version and use that. Your choice of game and mods is kept.
+
+**From source:** install the .NET 8 SDK, get the source from [GitHub](https://github.com/gibbo101/cnc-map-editor), and run
+this in its folder.
+
+```bash
+dotnet run --project MobiusEditor.App
+```
 
 ## The first start
 The editor asks for the game and your mods.
@@ -66,5 +71,7 @@ Delete it to be asked again.
 ## How it was verified
 - **The first start:** done in the editor on Linux, with a new user's empty settings, a Steam library holding the game
   and three Workshop mods. It found all of them, and the picture above is from that run.
-- **The download packages:** built and started on Linux. The Windows one has been run in Wine only.
+- **The download packages:** both built and started on Linux, the Windows one in Wine.
+- **Windows:** used on a Windows 11 PC, with Steam and the game on different drives. The editor found the game and the mods
+  by itself. Windows' warning came up once, at the first start.
 - **The kept file and the mods that clash:** the editor's tests.

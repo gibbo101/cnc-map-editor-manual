@@ -37,7 +37,8 @@ The editor won't do what you want, or the game won't show the map.
 | Buildings or units are missing | Was the mod that has them ticked in the game? |
 | The computer builds nothing | It needs a trigger with ["Production begins…"](editing/triggers.md#triggers-to-copy) |
 | The mission never ends | It needs a trigger that wins it and one that loses it |
-| A co-op mission won't start | It needs a person in every seat |
+| A co-op mission won't start | It needs a person for each of its players, and no computer players |
+| The lobby shows more seats than your map has starts | The game counts every waypoint as a seat, up to 8. Leave the extra seats empty, or on a skirmish map take the other waypoints away |
 
 ## Ask or report
 Open an [issue](https://github.com/gibbo101/cnc-map-editor/issues). Say what you did, what you saw, the editor's version, which

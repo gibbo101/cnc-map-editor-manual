@@ -62,9 +62,13 @@ On the [Rules tab](../editing/map-settings.md#rules), `TechLevel=-1` stops one t
 
 ## Playing it
 Save it as `.mpr` in [the folder the editor suggests](../editing/saving-and-playing.md#where-to-save). In the game, host a LAN
-game and pick the map on the **Custom** tab. It starts only when a person sits in every seat, so testing takes as many players
-as it has seats.
+game and pick the map on the **Custom** tab. It starts only when every player it is made for is there and no computer player is in the lobby, so testing
+takes as many people as it has players.
+
+**The lobby can show more seats than that.** The game counts every waypoint on your own map as a seat, up to 8. Leave the extra
+seats empty.
 
 ## How it was verified
 The editor's tests make a co-op mission in the Settings window, save it, read it back, and check each warning. What the mod
-does with it was read in the mod's own source.
+does with it was read in the mod's own source. The seats the lobby shows were seen with a map for three
+players, and how it counts them was read in the game's own program.

@@ -19,9 +19,6 @@ These were built and checked by the editor's own tests, but not yet seen working
 
 | What | Page |
 |---|---|
-| The Windows version on a real Windows PC. It has run in Wine | [Installing and starting](getting-started/installing.md) |
-| The PowerShell commands, on a real Windows PC | [The command line](command-line/cncmap.md#on-windows) |
-| A skirmish map made here from nothing, played in the game | [Your first map](getting-started/your-first-map.md) |
 | A single-player mission made here, started in the game | [Saving and playing](editing/saving-and-playing.md) |
 | The triggers to copy, played in the game | [Triggers](editing/triggers.md) |
 | A converted Tiberian Dawn map, played in the game | [Converting a Tiberian Dawn map](missions/converting-tiberian-dawn.md) |

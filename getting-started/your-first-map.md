@@ -4,7 +4,7 @@ description: A small skirmish map from nothing to the game’s lobby, in ten ste
 tags: [tutorial, skirmish, new map]
 holds_for: editor 0.9.0
 status: working
-unproven: [the finished map played in the game]
+unproven: []
 ---
 
 > [!NOTE]
@@ -46,4 +46,5 @@ Undo takes back any step: Ctrl+Z.
 
 ## How it was verified
 Each step was done in the editor, and its tests cover them one by one: making a map, painting, placing starts, saving,
-and the refusal to save with fewer than two starts. Playing the finished map is in [Still open](../still-open.md).
+and the refusal to save with fewer than two starts. A map made this way
+was played in a skirmish.

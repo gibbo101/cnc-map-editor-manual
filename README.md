@@ -18,8 +18,13 @@ and Linux, with the buildings and units of the mods you use.
 - **Have a mod?** [Teaching the editor your mod](for-mod-authors/mapeditor-json.md)
 - **Stuck?** [When something goes wrong](troubleshooting.md)
 
-**There is no public download yet.** [Installing and starting](getting-started/installing.md#get-it) says how to build it until
-there is.
+## Download
+| System | Download |
+|---|---|
+| Windows 10 or later, 64-bit | [cnc-map-editor-windows-x64.zip](https://github.com/gibbo101/cnc-map-editor/releases/latest/download/cnc-map-editor-windows-x64.zip) |
+| Linux, 64-bit | [cnc-map-editor-linux-x64.tar.gz](https://github.com/gibbo101/cnc-map-editor/releases/latest/download/cnc-map-editor-linux-x64.tar.gz) |
+
+[Installing and starting](getting-started/installing.md) has the rest.
 
 For making a mod, and for how the game itself works, see the
 [Red Alert Remastered Modding Field Manual](https://gibbo101.github.io/remastered-modding-field-manual/).
