@@ -2,7 +2,7 @@
 title: Co-op missions
 description: "Making a mission that two or more players win or lose together: seats, starts, bases, factions, winning and testing."
 tags: [co-op, multiplayer, missions, Tiberian Factions, LAN]
-holds_for: editor 0.10.1
+holds_for: editor 0.10.3
 status: working
 unproven: [a mission made from scratch in this editor played by two people]
 ---
@@ -47,7 +47,8 @@ are there.
 
 Then share it out:
 
-1. Change the owner of what the other players should have.
+1. Change the owner of what the other players should have. To change everything one house has, see
+   [Change a house to another](../editing/map-settings.md#change-a-house-to-another).
 2. For each of them, add a trigger with the event "All Destroyed..." for their house and the action "Loser is...".
 
 ## Which construction yard
@@ -64,6 +65,9 @@ these:
 ## The enemy
 Give each enemy house its own Credits, leave the players out of its allies, and start its factories with a trigger:
 ["Production begins…"](../editing/triggers.md#triggers-to-copy).
+
+In Tiberian Dawn's own missions the computer earns 28 times what a player does from the same harvester. Tiberian Factions pays
+both alike, so an enemy needs more Credits than the original mission gave it. They are in hundreds: 1000 gives it 100,000.
 
 ## Winning and losing
 **The mission ends only by its triggers.** Losing every building doesn't end it. It needs one trigger with the action "Winner

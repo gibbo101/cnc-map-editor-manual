@@ -2,7 +2,7 @@
 title: Map settings
 description: What is on each tab of the Settings window, and the few settings most maps need.
 tags: [settings, scenario, houses, credits, tech level, rules, briefing]
-holds_for: editor 0.9.0
+holds_for: editor 0.10.3
 status: working
 unproven: []
 ---
@@ -48,6 +48,19 @@ Choose a house at the top, then set what it has.
 - **Edge** is the side of the map its reinforcements come from, when their team has no Origin.
 - **Allies** are the houses it doesn't attack. Alliance goes one way, so tick it for both.
 
+### Change a house to another
+Choose the house at the top. The line under it counts what it has on the map. Pick another house at **Give it all to** and
+press OK. Everything moves at once:
+
+- its buildings, units and soldiers, and the base it was to build, if it was the base player;
+- its teams and triggers, and the triggers of others that name it, as in "Winner is...";
+- being the map's player or base player. In a co-op mission the player stays Multi1.
+
+**And the settings and allies below** also gives the other house this one's credits, tech level, edge, limits and allies. Every other
+house is then its ally or its enemy as it was this one's. It is ticked by itself when the other house has nothing on the map yet.
+
+To swap two houses, give each to the other before pressing OK. One Undo takes it all back.
+
 ## Co-op
 [Co-op missions](../missions/co-op-missions.md) has its own page. The tab is there when you edit Red Alert maps.
 
@@ -65,5 +78,6 @@ TechLevel=-1
 The short name is the one in brackets in the editor's lists.
 
 ## How it was verified
-The editor's tests change settings on each tab, press OK and Cancel, save, and read the file back. The meanings
+The editor's tests change settings on each tab, press OK and Cancel, save, and read the file back. They give a mission's houses
+away, swap two, and undo both. The meanings
 were read in the game's released source, not tried one by one.
