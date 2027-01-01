@@ -20,6 +20,7 @@ The editor won't do what you want, or the game won't show the map.
 |---|---|
 | "Game install not found" | **Game and mods…**, then Browse… to the folder named `CnCRemastered` |
 | Two mods can't be used together | They define the same thing. Untick one |
+| Something is drawn as a grey box | No ticked mod has its picture. A mod may keep its art in a second mod: for Tiberian Factions, tick **Tiberian Sun HD Assets** too |
 | A unit of your mod isn't listed | Is the mod ticked, with a ★? If it has no ★, it doesn't [tell the editor its types](for-mod-authors/mapeditor-json.md) |
 | A piece of ground isn't listed | It has no art on this map's [theatre](editing/ground-and-trees.md#why-a-piece-isnt-there) |
 | Cell trig. is empty | [No trigger yet](editing/waypoints-and-cell-triggers.md#cell-triggers) has an event a cell can set off |
