@@ -2,7 +2,7 @@
 title: The window and its controls
 description: What each part of the editor’s window does, the mouse, the keys, zooming, the search box and the status line.
 tags: [window, mouse, keyboard, zoom, search, undo]
-holds_for: editor 0.9.0
+holds_for: editor 0.10.2
 status: working
 unproven: []
 ---
@@ -54,6 +54,7 @@ click.
 | Ctrl+Z | Undo |
 | Ctrl+Y, or Ctrl+Shift+Z | Redo |
 | Ctrl+S | Save |
+| Delete | Removes the selected object |
 
 The keys that move the view don't work while you type in the search box or have just chosen from a list. Click the map and they
 work again. Right-click first if you have something chosen, or the click places it.
@@ -68,9 +69,13 @@ Type in the search box to narrow every tab at once. It looks in names and in the
 ![Searching for "tesla" on the Buildings tab](../img/search.png)
 
 ## Erasing
-Press **Eraser**, then click or drag. It removes the kind of thing your brush would place, or what the open tab holds
-when there is no brush. The box at the pointer turns red. With Buildings open it takes away buildings and leaves the
-ground alone. Press Eraser again, or the right mouse button, to stop.
+Press **Eraser**, then click or drag. It removes the top thing at the pointer, whichever tab is open: a building, a unit, a
+soldier, a tree, then walls or ore, then a crater. The red box shows what will go. Press Eraser again, or the right mouse
+button, to stop.
+
+- **One object:** click it with no brush chosen and press **Delete**.
+- **The ground stays.** To clear ground, paint with `clear1`, or press Eraser while a piece of ground is chosen.
+- **Cell triggers and waypoints** go only while their tab is open. There they go first.
 
 ![The eraser over a Tesla Coil](../img/eraser.png)
 

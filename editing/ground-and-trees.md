@@ -27,7 +27,7 @@ You are shaping the land.
 
 ## Tips
 - A piece of ground needn't be a full rectangle. The cells its picture leaves out stay as they were.
-- **`clear1` is plain ground.** Paint with it, or use the Eraser, to take ground away.
+- **`clear1` is plain ground.** Paint with it to take ground away.
 - The game's shores, cliffs and rivers come in numbered families whose pieces fit end to end. Put one down, zoom in,
   and look for the next that continues its line.
 - Drag with a small water tile to fill a lake, then put shores round it.

@@ -2,7 +2,7 @@
 title: Buildings, units and infantry
 description: Placing, moving and changing objects, what each property means, and making a base the computer rebuilds.
 tags: [buildings, units, infantry, properties, base, house]
-holds_for: editor 0.9.0
+holds_for: editor 0.10.2
 status: working
 unproven: []
 ---
@@ -31,12 +31,13 @@ shows the mod's name first and the house's own in brackets: `Nod (BadGuy)`.
 
 ## Moving and changing
 With no brush chosen, click an object to select it. Hold the button and drag to move it. "Can't move there." means
-something is in the way or it is the edge of the map.
+something is in the way or it is the edge of the map. Press **Delete** to remove the selected object.
 
 ![A refinery's properties on the right](../img/properties.png)
 
 | Property | For | What it means |
 |---|---|---|
+| Type | Units, infantry | What it is. Change it and everything else stays as it was. A unit is offered others that move as it does: vehicles, or ships |
 | House | All | The owner |
 | Strength | All | Health, from 1 to 256. 256 is full |
 | Direction | Units, infantry, buildings with a turret | The way it faces |
