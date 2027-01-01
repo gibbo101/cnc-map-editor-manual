@@ -66,8 +66,9 @@ these:
 Give each enemy house its own Credits, leave the players out of its allies, and start its factories with a trigger:
 ["Production begins…"](../editing/triggers.md#triggers-to-copy).
 
-In Tiberian Dawn's own missions the computer earns 28 times what a player does from the same harvester. Tiberian Factions pays
-both alike, so an enemy needs more Credits than the original mission gave it. They are in hundreds: 1000 gives it 100,000.
+In Tiberian Dawn's own missions the computer is paid up to 28 times what a player gets for the same Tiberium, as far as its silos
+can hold it. Tiberian Factions pays both alike, so an enemy may need more Credits than the original mission gave it. They are in
+hundreds: 1000 gives it 100,000.
 
 ## Winning and losing
 **The mission ends only by its triggers.** Losing every building doesn't end it. It needs one trigger with the action "Winner
