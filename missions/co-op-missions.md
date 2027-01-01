@@ -73,7 +73,7 @@ can hold it. Tiberian Factions pays both alike unless you say otherwise:
 2. Tick **Harvests pay far more, as in Tiberian Dawn**. Do it for each enemy house that should have it.
 
 It works only for a house the computer plays, in missions and co-op, and it needs a refinery and a harvester. If the box isn't
-there, your version of the mod doesn't have this yet. More Credits help then. They are in hundreds: 1000 gives it 100,000.
+there, you have a Tiberian Factions older than 6.6.1. More Credits help then. They are in hundreds: 1000 gives it 100,000.
 
 ## Winning and losing
 **The mission ends only by its triggers.** Losing every building doesn't end it. It needs one trigger with the action "Winner
