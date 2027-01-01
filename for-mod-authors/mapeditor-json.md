@@ -2,7 +2,7 @@
 title: Teaching the editor your mod
 description: A mapeditor.json beside your mod’s ccmod.json puts your buildings, units and theatres into the editor. What to write first, and how to test it.
 tags: [mod authors, mapeditor.json, manifest, types]
-holds_for: editor 0.9.0
+holds_for: editor 0.10.3
 status: working
 unproven: []
 ---
@@ -45,7 +45,7 @@ the types. In [the Game and mods window](../getting-started/installing.md#the-fi
 - **`owner`** is a house, and decides which group it is listed in.
 
 ## Everything it can hold
-Buildings, units, infantry, ground, overlays, terrain, resources, theatres, names and colours for houses, targets for the "attack a
+Buildings, units, infantry, ground, overlays, terrain, resources, theatres, names and colours for houses, yes or no settings for a house (`house_switches`), targets for the "attack a
 type" order, and maps larger than the game's own. The
 [format's full description](https://github.com/gibbo101/cnc-map-editor/blob/main/docs/mapeditor-json.md) is in the editor's
 source, where it stays in step with the program.

@@ -47,6 +47,9 @@ Choose a house at the top, then set what it has.
 - **IQ** is how much the computer does by itself. At 5 the house [builds without being told to](triggers.md#triggers-to-copy).
 - **Edge** is the side of the map its reinforcements come from, when their team has no Origin.
 - **Allies** are the houses it doesn't attack. Alliance goes one way, so tick it for both.
+- **Your mod's own settings:** a mod can add tick boxes here, under "Player controls this house". Rest the mouse on one to see
+  what it does. Tiberian Factions has one for [the enemy's income](../missions/co-op-missions.md#the-enemy). They are greyed out for
+  Multi1 to Multi8.
 
 ### Change a house to another
 Choose the house at the top. The line under it counts what it has on the map. Pick another house at **Give it all to** and
@@ -56,7 +59,7 @@ press OK. Everything moves at once:
 - its teams and triggers, and the triggers of others that name it, as in "Winner is...";
 - being the map's player or base player. In a co-op mission the player stays Multi1.
 
-**And the settings and allies below** also gives the other house this one's credits, tech level, edge, limits and allies. Every other
+**And the settings and allies below** also gives the other house this one's credits, tech level, edge, limits, mod settings and allies. Every other
 house is then its ally or its enemy as it was this one's. It is ticked by itself when the other house has nothing on the map yet.
 
 To swap two houses, give each to the other before pressing OK. One Undo takes it all back.

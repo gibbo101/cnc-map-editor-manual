@@ -67,8 +67,13 @@ Give each enemy house its own Credits, leave the players out of its allies, and 
 ["Production begins…"](../editing/triggers.md#triggers-to-copy).
 
 In Tiberian Dawn's own missions the computer is paid up to 28 times what a player gets for the same Tiberium, as far as its silos
-can hold it. Tiberian Factions pays both alike, so an enemy may need more Credits than the original mission gave it. They are in
-hundreds: 1000 gives it 100,000.
+can hold it. Tiberian Factions pays both alike unless you say otherwise:
+
+1. Under **Settings… > Houses**, choose the enemy's house.
+2. Tick **Harvests pay far more, as in Tiberian Dawn**. Do it for each enemy house that should have it.
+
+It works only for a house the computer plays, in missions and co-op, and it needs a refinery and a harvester. If the box isn't
+there, your version of the mod doesn't have this yet. More Credits help then. They are in hundreds: 1000 gives it 100,000.
 
 ## Winning and losing
 **The mission ends only by its triggers.** Losing every building doesn't end it. It needs one trigger with the action "Winner
